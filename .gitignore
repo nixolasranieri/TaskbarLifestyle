@@ -1,0 +1,8 @@
+personagem.json
+personagem.json.tmp
+__pycache__/
+build/
+dist/
+*.spec
+*.exe
+.~lock.*
